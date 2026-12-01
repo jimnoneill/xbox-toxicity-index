@@ -71,4 +71,13 @@ What changed in this repository. DATA_COMPLIANCE.md records the source of each d
 
 What changed on Hugging Face. The dataset jimnoneill/xbox-political-compulsion-dataset holds labels with post IDs and no post text. Its history was reset and the superseded files were deleted, so earlier versions with text cannot be retrieved. The dataset is private.
 
-Archived versions. The Zenodo archives hold no post text or post IDs. Their case-study results were computed on the archives as collected.
+Archived versions. The Zenodo archives hold no post text or post IDs. Versions up to 2026.11.15 hold case-study results computed on the archives as collected; version 2026.12.01 below replaces them with the results of the cleaned archives.
+
+## Version 2026.12.01
+
+Software archive: https://doi.org/10.5281/zenodo.24725283 (previous version 10.5281/zenodo.24252944)
+Derived results and annotation metadata: https://doi.org/10.5281/zenodo.24725286 (previous version 10.5281/zenodo.24252949)
+
+Added code: DATA_COMPLIANCE.md, scripts/v7/compliance_01 to compliance_04, analysis/runs/lee_check_20261130 and tools/hf_dataset (see the check above).
+
+Replaced data (Zenodo only): output/v7/t6/numbers_t6.json, with the case-study descriptors and completeness checks of the cleaned archives. Added data (Zenodo only): analysis/runs/lee_check_20261130, with the counts of the check by account and reason, every case-study number before and after the check, the case-study transfer of the event-content models on the cleaned archives, and monthly post counts of the personal account. Other files of version 2026.11.15 are unchanged in both archives.
