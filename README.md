@@ -25,7 +25,7 @@ Modules `compulsion_signatures.py`, `disorder_baseline.py`, and `fusion.py` belo
 
 ## Data
 
-Not included. The congressional corpus is the public congresstweets archive (github.com/alexlitel/congresstweets); roll-call data come from Voteview; the replication panel is Harvard Dataverse doi:10.7910/DVN/19MIBB. The case-study archives were collected through the X API and are not redistributed. Scripts that call the X API read a bearer token from a local credentials file outside the repository.
+Not included. The congressional corpus is the public congresstweets archive (github.com/alexlitel/congresstweets); roll-call data come from Voteview; the replication panel is Harvard Dataverse doi:10.7910/DVN/19MIBB. The case-study archives were collected through the X API and are not redistributed. Scripts that call the X API read a bearer token from a local credentials file outside the repository. DATA_COMPLIANCE.md records the source of each dataset, what is shared, and the check of the case-study archives against X on 30 November 2026.
 
 ## Models
 
