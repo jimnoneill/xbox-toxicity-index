@@ -38,6 +38,10 @@ Every post the compliance endpoint reported as deleted was also unavailable thro
 
 The check also explains a difference noted when the archive was compared with X's own monthly counts. In November 2024 and March 2025 the archive held 4.4 and 2.5 percent more posts than X's counts endpoint reported. Every post from November 2024 and all but one from March 2025 still load on X, so the difference is not deleted posts. X's monthly counts include both versions of an edited post (scripts/v7/compliance_03_edited_versions.py: removing older versions turns 2 months that differ by more than 1 percent into 29), so edits do not explain it either. The difference lies in X's counts.
 
+## Stored copies
+
+On 1 December 2026 the removed posts were deleted from every stored copy on the analysis machines: the archives, the raw API responses, the post-level score tables, and the spreadsheet of the first collection (scripts/v7/compliance_05_scan_stored_copies.py finds them; compliance_06_purge_stored_copies.py removes them). Posts that are also in the public congresstweets archive stay in the congressional corpus, which was not collected through the X API. Human annotation records keep every row, because the only removed posts they quote are older versions of edited posts, which X still shows. The classifier cards on Hugging Face no longer quote training posts as examples (tools/hf_dataset/strip_head_cards.py).
+
 ## Case-study analyses after the check
 
 Every analysis behind a case-study number was rerun on the cleaned archives (analysis/runs/lee_check_20261130). The rerun first reproduced the values computed on the archives as collected, so each number is traced to its source. The changes are small, and the manuscript reports the values from the cleaned archives.

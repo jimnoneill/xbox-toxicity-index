@@ -69,7 +69,7 @@ What was done. Every collected post of the two case-study accounts was checked a
 
 What changed in this repository. DATA_COMPLIANCE.md records the source of each dataset and the check; scripts/v7/compliance_01 to compliance_04 run the check and build the cleaned archives; analysis/runs/lee_check_20261130 reruns the case study; tools/hf_dataset holds the scripts and card of the Hugging Face dataset.
 
-What changed on Hugging Face. The dataset jimnoneill/xbox-political-compulsion-dataset holds labels with post IDs and no post text. Its history was reset and the superseded files were deleted, so earlier versions with text cannot be retrieved. The dataset is private.
+What changed on Hugging Face. The dataset jimnoneill/xbox-political-compulsion-dataset holds labels with post IDs and no post text. Its history was reset and the superseded files were deleted, so earlier versions with text cannot be retrieved. The dataset is private. The eight classifier cards of the model jimnoneill/xbox-compulsion-classifier no longer quote training posts as examples, which the classifier library had added automatically.
 
 Archived versions. The Zenodo archives hold no post text or post IDs. Versions up to 2026.11.15 hold case-study results computed on the archives as collected; version 2026.12.01 below replaces them with the results of the cleaned archives.
 
