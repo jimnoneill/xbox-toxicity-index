@@ -62,3 +62,13 @@ Corrected code: the class order of the general-purpose emotion model (see the co
 Added code and designs: the rescoring of the corpus with all four emotion outputs and the analysis of the two anger scores (scripts/v7/emotion4_score.py, emotion4_apply.py, emotion_anger_stats.py), and the fifth round of tests of the viability framework (scripts/v7/rvt_e_DESIGN.md, rvt_e_01 to rvt_e_09, rvt_e_run.sh).
 
 Corrected data (Zenodo only): annotation/classifier_vs_human.csv with the emotion model's measures renamed to what they are and all values unchanged. Added data (Zenodo only): the two anger scores on the full corpus, the 150-post pilot recomputed, the run record of the rescoring, and aggregate results of the fifth round of tests. Member-level tables are not released. Other files of version 2026.11.11 are unchanged in both archives.
+
+## Check of the case-study archives against X, 30 November 2026
+
+What was done. Every collected post of the two case-study accounts was checked against X with its batch compliance endpoint and its embed endpoint. The 67 posts no longer available and the 870 superseded versions of posts edited after publication were removed, and every case-study analysis was rerun on the cleaned archives. DATA_COMPLIANCE.md gives the details.
+
+What changed in this repository. DATA_COMPLIANCE.md records the source of each dataset and the check; scripts/v7/compliance_01 to compliance_04 run the check and build the cleaned archives; analysis/runs/lee_check_20261130 reruns the case study; tools/hf_dataset holds the scripts and card of the Hugging Face dataset.
+
+What changed on Hugging Face. The dataset jimnoneill/xbox-political-compulsion-dataset holds labels with post IDs and no post text. Its history was reset and the superseded files were deleted, so earlier versions with text cannot be retrieved. The dataset is private.
+
+Archived versions. The Zenodo archives hold no post text or post IDs. Their case-study results were computed on the archives as collected.

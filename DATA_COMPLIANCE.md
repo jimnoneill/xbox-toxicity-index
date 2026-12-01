@@ -38,6 +38,10 @@ Every post the compliance endpoint reported as deleted was also unavailable thro
 
 The check also explains a difference noted when the archive was compared with X's own monthly counts. In November 2024 and March 2025 the archive held 4.4 and 2.5 percent more posts than X's counts endpoint reported. Every post from November 2024 and all but one from March 2025 still load on X, so the difference is not deleted posts. X's monthly counts include both versions of an edited post (scripts/v7/compliance_03_edited_versions.py: removing older versions turns 2 months that differ by more than 1 percent into 29), so edits do not explain it either. The difference lies in X's counts.
 
+## Case-study analyses after the check
+
+Every analysis behind a case-study number was rerun on the cleaned archives (analysis/runs/lee_check_20261130). The rerun first reproduced the values computed on the archives as collected, so each number is traced to its source. The changes are small, and the manuscript reports the values from the cleaned archives.
+
 ## Reproducing the check
 
 On the analysis server, with the X bearer token in ~/x_box/.secrets/x_api.json:
