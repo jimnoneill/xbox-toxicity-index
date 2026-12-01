@@ -33,7 +33,7 @@ Present and absent labels for training used these cutoffs on the reviewed scores
 
 | File | Contents |
 |---|---|
-| `annotation/thread_audit_labels_human_20261109.csv` | Audit of the rule that joins consecutive posts into thread events: 200 randomly sampled joined pairs from the every-third-day sample, with both X post ids and the author's review label of 9 November 2026 (181 continuation, 13 separate, 6 unsure). The public copy without ids is in the Zenodo data archive, doi:10.5281/zenodo.24095876 |
+| `annotation/thread_audit_labels_human_20261109.csv` | Audit of the rule that joins consecutive posts into thread events: 200 randomly sampled joined pairs from the every-third-day sample, with both X post ids and the author's review label of 9 November 2026 (181 continuation, 13 separate, 6 unsure). The public copy without ids is in the Zenodo data archive, doi:10.5281/zenodo.24725286 |
 
 ## Other files
 

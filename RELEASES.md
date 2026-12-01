@@ -2,8 +2,12 @@
 
 The submission analysis extensions are archived with the original analysis source. The software is MIT licensed, including the added analysis extensions, as authorized by the copyright owner.
 
-Software archive: https://doi.org/10.5281/zenodo.23968306
-Derived results and annotation metadata: https://doi.org/10.5281/zenodo.23968308
+Software archive (always the current version): https://doi.org/10.5281/zenodo.23968305
+Derived results and annotation metadata (always the current version): https://doi.org/10.5281/zenodo.23968307
+
+The current version is 2026.12.01. Versions 2026.11.04 to 2026.11.15 were removed on 1 December 2026 (see the last section); their DOIs below now lead to removal notices.
+
+Version 2026.11.04: software 10.5281/zenodo.23968306, derived results 10.5281/zenodo.23968308.
 
 The data archive contains selected aggregate numerical results and numerical training/annotation labels, not the original post text or a complete retrainable corpus. The private source dataset remains private. Both archive READMEs and manifests state exclusions, provenance and reproducibility boundaries. Existing numerical analysis results were not recomputed for this release.
 
@@ -81,3 +85,9 @@ Derived results and annotation metadata: https://doi.org/10.5281/zenodo.24725286
 Added code: DATA_COMPLIANCE.md, scripts/v7/compliance_01 to compliance_04, analysis/runs/lee_check_20261130 and tools/hf_dataset (see the check above).
 
 Replaced data (Zenodo only): output/v7/t6/numbers_t6.json, with the case-study descriptors and completeness checks of the cleaned archives. Added data (Zenodo only): analysis/runs/lee_check_20261130, with the counts of the check by account and reason, every case-study number before and after the check, the case-study transfer of the event-content models on the cleaned archives, and monthly post counts of the personal account. Other files of version 2026.11.15 are unchanged in both archives.
+
+## Removal of earlier versions and of the model's history, 1 December 2026
+
+Zenodo. Versions 2026.11.04, 2026.11.09, 2026.11.10, 2026.11.11 and 2026.11.15 of both archives were deleted within Zenodo's 30-day window, so that only version 2026.12.01 is cited. Version 2026.12.01 contains every file of the earlier versions except those it corrects: the code and pilot table of the emotion class-order correction and the case-study descriptors computed before the check against X. The earlier versions also linked to revisions of the classifier repository whose cards quoted training posts. Their DOIs lead to Zenodo's removal notices. The README and MANIFEST inside version 2026.12.01 still name the previous version's DOI, which now leads to its removal notice.
+
+Hugging Face. The history of the model repository jimnoneill/xbox-compulsion-classifier was reset to a single commit, so that the earlier revisions of the classifier cards, which quoted training posts, are no longer part of it. The classifiers are unchanged.
