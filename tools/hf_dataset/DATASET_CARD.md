@@ -56,8 +56,8 @@ The outputs of cardiffnlp/twitter-roberta-base-emotion are in the order anger, j
 
 - Classifiers: huggingface.co/jimnoneill/xbox-compulsion-classifier
 - Analysis code: github.com/jimnoneill/xbox-toxicity-index
-- Software archive: doi:10.5281/zenodo.24252944
-- Derived results and annotation metadata: doi:10.5281/zenodo.24252949
+- Software archive: doi:10.5281/zenodo.24725283
+- Derived results and annotation metadata: doi:10.5281/zenodo.24725286
 
 ## Use
 
