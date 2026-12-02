@@ -66,17 +66,6 @@ VIRULENCE_WEIGHTS = {
     "burst_bonus": 0.05,
 }
 
-# ── Compulsion score weights ──────────────────────────────────────
-COMPULSION_WEIGHTS = {
-    "activity": 0.20,
-    "burstiness": 0.25,
-    "night_activity": 0.15,
-    "session_intensity": 0.15,
-    "reply_reactivity": 0.10,
-    "repetition": 0.10,
-    "emoji_media_sparsity": 0.05,
-}
-
 # ── Batch sizes ───────────────────────────────────────────────────
 CLASSIFICATION_BATCH_SIZE = 32
 EMBEDDING_BATCH_SIZE = 16

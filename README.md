@@ -21,7 +21,7 @@ The code scores congressional social media posts with fourteen text classifiers,
 | `scripts/v7/` | Entry points for every analysis and figure in the manuscript |
 | `tests/` | Leakage perturbation tests and estimator checks |
 
-Modules `compulsion_signatures.py`, `disorder_baseline.py`, and `fusion.py` belong to an earlier version of the project and are not used by the manuscript analyses.
+Code from an earlier version of the project, which the manuscript analyses do not use, was removed on 1 December 2026 (see RELEASES.md).
 
 ## Data
 

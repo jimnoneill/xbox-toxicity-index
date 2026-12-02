@@ -1,14 +1,18 @@
 """
-X-Box Pipeline — Classifier-based tweet analysis for political accounts.
+X-Box Pipeline: classifier scores and posting-rhythm analysis for congressional accounts.
 
 Modules:
-    data        — Senator handle collection, tweet dataset loading
-    classifiers — Multi-head text classification (sentiment, toxicity, etc.)
-    embeddings  — Embedding generation using MTEB-leading models
-    behavioral  — Compulsive usage pattern detection (temporal/metadata)
-    fusion      — Score fusion and hierarchical modeling
-    report      — Report generation (JSON, Markdown)
-    cli         — Command-line orchestrator
+    data          Senator handle collection, post dataset loading
+    classifiers   Multi-head text classification (sentiment, toxicity, etc.)
+    embeddings    Embedding generation
+    hygiene       Stream cleaning before the timing analyses
+    temporal_v2   Rhythm descriptors
+    location      Roll-call location model
+    hawkes, pointprocess_models, binned_model, binned_model_b    Timing models
+    forecast_p1, forecast_p2, forecast_p3                        Forecasting experiments
+    kistner_ext   External replication on the 2009 to 2022 panel
+
+See README.md for the module table.
 """
 
 __version__ = "0.1.0"
