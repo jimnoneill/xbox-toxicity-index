@@ -1,3 +1,5 @@
 # Manuscript typesetting
 
 `typeset_docx.py` builds the journal-style Word manuscript and supplement (Arial, black text, three-line tables, figures placed after their first callout) from the Markdown sources. `layout_loop.sh` renders the documents to PDF with LibreOffice, and `layout_check.py` delays any figure that would leave a page ending early, repeating until the layout settles and checking that figures stay in numerical order. `qc_docx.py` verifies that every run is Arial and black.
+
+`gdoc_layer.py` adds one reviewer's changes as tracked changes to a .docx exported from the shared Google Doc. It keeps every co-author suggestion and comment exactly as they are, edits only text no co-author has touched, and can add comments, replies to existing comments and yellow highlights. It checks that rejecting every change still gives the shared document's base text, that the reviewer's layer alone gives the planned text, and that the co-authors' layer is unchanged. The plan format is described at the top of the script.
